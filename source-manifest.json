@@ -1,0 +1,23 @@
+{
+  "retrieved": "2026-10-08",
+  "source": "https://missingmigrants.iom.int/",
+  "files": {
+    "missing-migrants.csv": {
+      "sha256": "be25678e0a82672521e5c43b2404604e24d0f3a068028eacf26ce65a8fc38732",
+      "bytes": 7913939,
+      "source_url": "https://missingmigrants.iom.int/sites/g/files/tmzbdl601/files/report-migrant-incident/Missing_Migrants_Global_Figures_allData.csv"
+    },
+    "MissingMigrants-Global-2019-12-31_correct.csv": {
+      "sha256": "2ffb4da8e0fb4c5feb135d8c20da02cbf99c52aae7df83ef908b10c209506dd5",
+      "bytes": 1680500,
+      "source_url": "https://www.kaggle.com/datasets/snocco/missing-migrants-project",
+      "note": "Historical file, retained unchanged from the preceding version."
+    },
+    "MM_14_21.csv": {
+      "sha256": "e9efab8334de1235abe709e01b0ea7c245efac963a28dc676dd20c4b9f355d01",
+      "bytes": 3146959,
+      "source_url": "https://www.kaggle.com/datasets/snocco/missing-migrants-project",
+      "note": "Historical file, retained unchanged from the preceding version."
+    }
+  }
+}
